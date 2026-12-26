@@ -18,6 +18,10 @@ demented vs. non-demented subjects, separately per modality and via
 late-fusion, and uses Grad-CAM to relate model attention to known
 AD-affected brain regions.
 
+| Structural MRI | Amyloid PET |
+| :---: | :---: |
+| <img src="samples/mri-sample.png" width="218" alt="Axial slice of a structural brain MRI in grayscale"> | <img src="samples/pet-sample.png" width="218" alt="Axial slice of an amyloid PET scan in a green and yellow color map"> |
+
 ## Current status: data + model pipeline ported, not validated on real data
 
 > [!WARNING]
